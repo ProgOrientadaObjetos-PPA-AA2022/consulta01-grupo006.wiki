@@ -14,7 +14,7 @@ La manera más simple de definir una clase se visualiza así:
 ![Ejemplo de definición de clase Pyhton](https://github.com/ProgOrientadaObjetos-PPA-AA2022/consulta01-grupo006/blob/main/Im%C3%A1genes%20wiki/Imagen2.png)  
 
   Entonces, para crear una nueva clase, se emplea la palabra reservada class, seguido de un nombre escrito en minúscula, a excepción de la primera letra de cada palabra, ya que estas van en mayúscula y sin guiones bajos.  
-  Cabe recalcar, que las definiciones de clases son similares a las definiciones de funciones (instrucciones def) ya que deben ejecutarse antes de que se efectúen (De preferencia se debe poner una definición de clase dentro de una rama de un if, o dentro de una función.)
+  Cabe recalcar, que las definiciones de clases son similares a las definiciones de funciones (instrucciones def) ya que deben ejecutarse antes de que se efectúen (De preferencia se debe poner una definición de clase dentro de una rama de un if, o dentro de una función).  
   Las definiciones de funciones dentro de una clase usualmente poseen una lista de argumentos peculiar, dictada por las convenciones de invocación de métodos.  
   Python Software Foundation (2020) menciona que, cuando se ingresa una definición de clase, se crea un nuevo espacio de nombres, el cual se usa como ámbito local; por lo tanto, todas las asignaciones a variables locales van a este nuevo espacio de nombres. En particular, las definiciones de funciones asocian el nombre de las funciones nuevas allí.   
   Cuando una definición de clase se finaliza normalmente se crea un objeto clase. Básicamente, este objeto envuelve los contenidos del espacio de nombres creado por la definición de la clase.  
