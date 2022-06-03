@@ -8,7 +8,7 @@
   Las clases de Python, además, suministra todas las características normales de la Programación Orientada a Objetos: el mecanismo de la herencia de clases permite múltiples clases base, una clase derivada puede sobre escribir cualquier método de su(s) clase(s) base, y un método puede llamar al método de la clase base con el mismo nombre. Los objetos pueden tener una cantidad arbitraria de datos de cualquier tipo. Igual que con los módulos, las clases participan de la naturaleza dinámica de Python: se crean en tiempo de ejecución, y pueden modificarse luego de la creación.
 <SINTAXIS DE DEFINICIÓN DE CLASES>
 La manera más simple de definir una clase se visualiza así:
-[https://github.com/ProgOrientadaObjetos-PPA-AA2022/consulta01-grupo006/blob/main/Im%C3%A1genes%20wiki/Imagen2.png](Ejemplo de definición de clase Python)
+![Ejemplo de definición de clase Pyhton](https://github.com/ProgOrientadaObjetos-PPA-AA2022/consulta01-grupo006/blob/main/Im%C3%A1genes%20wiki/Imagen2.png)
   Entonces, para crear una nueva clase, se emplea la palabra reservada class, seguido de un nombre escrito en minúscula, a excepción de la primera letra de cada palabra, ya que estas van en mayúscula y sin guiones bajos,
   Cabe recalcar, que las definiciones de clases son similares a las definiciones de funciones (instrucciones def) ya que deben ejecutarse antes de que se efectúen (De preferencia se debe poner una definición de clase dentro de una rama de un if, o dentro de una función.)
   Las definiciones de funciones dentro de una clase usualmente poseen una lista de argumentos peculiar, dictada por las convenciones de invocación de métodos.
