@@ -1,4 +1,4 @@
-# CLASES, CONSTRUCTORES Y OBJETOS EN PYHON
+````# CLASES, CONSTRUCTORES Y OBJETOS EN PYHON
   Como es de nuestro conocimiento “Python también permite la programación orientada a objetos, que es un paradigma de programación en la que los datos y las operaciones que pueden realizarse con esos datos se agrupan en unidades lógicas llamadas objetos” Sánchez (2021).
 
 ![Ejemplo de clases, objetos y constructores en python](https://github.com/ProgOrientadaObjetos-PPA-AA2022/consulta01-grupo006/blob/main/Im%C3%A1genes%20wiki/Imagen1.png)
