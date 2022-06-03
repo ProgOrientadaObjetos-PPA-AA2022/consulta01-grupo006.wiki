@@ -1,4 +1,5 @@
-````# CLASES, CONSTRUCTORES Y OBJETOS EN PYHON
+
+# **CLASES, CONSTRUCTORES Y OBJETOS EN PYHON**
   Como es de nuestro conocimiento “Python también permite la programación orientada a objetos, que es un paradigma de programación en la que los datos y las operaciones que pueden realizarse con esos datos se agrupan en unidades lógicas llamadas objetos” Sánchez (2021).
 
 ![Ejemplo de clases, objetos y constructores en python](https://github.com/ProgOrientadaObjetos-PPA-AA2022/consulta01-grupo006/blob/main/Im%C3%A1genes%20wiki/Imagen1.png)
@@ -19,5 +20,3 @@ La manera más simple de definir una clase se visualiza así:
   Python Software Foundation (2020) menciona que, cuando se ingresa una definición de clase, se crea un nuevo espacio de nombres, el cual se usa como ámbito local; por lo tanto, todas las asignaciones a variables locales van a este nuevo espacio de nombres. En particular, las definiciones de funciones asocian el nombre de las funciones nuevas allí.   
   Cuando una definición de clase se finaliza normalmente se crea un objeto clase. Básicamente, este objeto envuelve los contenidos del espacio de nombres creado por la definición de la clase.  
   El ámbito local original (el que tenía efecto justo antes de que ingrese la definición de la clase) es restablecido, y el objeto clase se asocia allí al nombre que se le puso a la clase en el encabezado de su definición.
-
-
