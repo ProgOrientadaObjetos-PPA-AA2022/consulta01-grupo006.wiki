@@ -1,4 +1,4 @@
-
+<div class=text-justify>
 # **CLASES, CONSTRUCTORES Y OBJETOS EN PYHON**
   Como es de nuestro conocimiento “Python también permite la programación orientada a objetos, que es un paradigma de programación en la que los datos y las operaciones que pueden realizarse con esos datos se agrupan en unidades lógicas llamadas objetos” Sánchez (2021).
 
