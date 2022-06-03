@@ -8,7 +8,7 @@ Además, se usa la palabra clave “self” en el método __init__() para dar va
 ### TIPOS DE CONSTRUCTORES
 
 Según Lima (2018) existen dos tipos de constructores y son:  
-- ### Constructor predeterminado:  
+- #### Constructor predeterminado:  
 Es un constructor simple que no acepta ningún argumento. Su definición tiene solo un argumento que es una referencia a la instancia que se está construyendo.  
 
 Por ejemplo:  
@@ -19,7 +19,7 @@ Salida:
 
 ![Ejemplo salida constructor](https://github.com/ProgOrientadaObjetos-PPA-AA2022/consulta01-grupo006/blob/main/Im%C3%A1genes%20wiki/Imagen4.png)
 
-- ### Constructor parametrizado:  
+- #### Constructor parametrizado:  
 Es un constructor que recibe parámetros. El constructor parametrizado toma su primer argumento como una referencia a la instancia que se está construyendo conocida como “self” y el resto de los argumentos son proporcionados por el programador.
 
 Por ejemplo:  
