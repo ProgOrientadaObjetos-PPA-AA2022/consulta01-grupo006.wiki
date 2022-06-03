@@ -8,7 +8,7 @@ Además, se usa la palabra clave “self” en el método __init__() para dar va
 ### TIPOS DE CONSTRUCTORES
 
 Según Lima (2018) existen dos tipos de constructores y son:  
-- #### Constructor predeterminado:  
+- ### Constructor predeterminado:  
 Es un constructor simple que no acepta ningún argumento. Su definición tiene solo un argumento que es una referencia a la instancia que se está construyendo.  
 
 Por ejemplo:  
